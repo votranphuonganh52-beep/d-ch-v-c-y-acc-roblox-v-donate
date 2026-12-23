@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLOX FRUITS GAMING</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090914;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#151329;padding:20px;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;
+ border-bottom:2px solid #a855f7;
+}
+.logo{font-size:23px;font-weight:bold;color:#c084fc}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{
+ text-align:center;padding:85px 15px;
+ background:linear-gradient(135deg,#241044,#090914,#39145a);
+}
+.hero h1{font-size:38px;color:#d8b4fe}
+.hero p{color:#ddd}
+.btn{
+ display:inline-block;padding:13px 22px;
+ background:#9333ea;color:white;
+ border-radius:9px;text-decoration:none;
+ border:0;cursor:pointer;
+}
+section{padding:50px 7%}
+h2{text-align:center;color:#d8b4fe;margin-bottom:30px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+}
+.card{
+ background:#19172c;border:1px solid #7435a9;
+ border-radius:15px;padding:25px;text-align:center;
+}
+.card h3{color:#c084fc}
+.price{font-size:28px;color:#d8b4fe;font-weight:bold}
+.card p{color:#ccc;line-height:1.6}
+input,textarea,select{
+ width:100%;padding:13px;margin:8px 0;
+ border-radius:8px;background:#101020;
+ border:1px solid #7435a9;color:white;
+}
+form{max-width:500px;margin:auto}
+footer{text-align:center;padding:25px;background:#151329;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">BLOX FRUITS</div>
+ <nav>
+  <a href="#home">Trang chủ</a>
+  <a href="#dichvu">Cày thuê</a>
+  <a href="#donate">Donate</a>
+  <a href="#datdon">Đặt dịch vụ</a>
+  <a href="#lienhe">Liên hệ</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1>BLOX FRUITS GAMING</h1>
+ <p>Dịch vụ cày thuê Blox Fruits VNG & Quốc tế</p>
+ <p>Uy tín - Nhiệt tình - Hỗ trợ tận tâm</p>
+ <a href="#dichvu" class="btn">XEM DỊCH VỤ</a>
+</div>
+
+<section id="dichvu">
+ <h2>⚔️ DỊCH VỤ CÀY THUÊ</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>BLOX FRUITS VNG</h3>
+   <p>Phiên bản Việt Nam</p>
+   <p>Hỗ trợ cày nhiệm vụ theo yêu cầu.</p>
+   <div class="price">50.000đ</div>
+   <p>Giá một gói dịch vụ</p>
+   <a href="#datdon" class="btn">ĐẶT NGAY</a>
+  </div>
+
+  <div class="card">
+   <h3>BLOX FRUITS QUỐC TẾ</h3>
+   <p>Phiên bản Roblox Quốc tế</p>
+   <p>Hỗ trợ cày nhiệm vụ theo yêu cầu.</p>
+   <div class="price">50.000đ</div>
+   <p>Giá một gói dịch vụ</p>
+   <a href="#datdon" class="btn">ĐẶT NGAY</a>
+  </div>
+ </div>
+</section>
+
+<section id="donate">
+ <h2>💜 HỮU DUYÊN DONATE</h2>
+ <div class="card" style="max-width:550px;margin:auto">
+  <h3>MỘT CHÚT TẤM LÒNG - MỘT NIỀM VUI</h3>
+  <p>Nếu bạn yêu thích website và muốn ủng hộ,
+  hãy donate tùy tâm.</p>
+  <p>Mọi sự ủng hộ đều đáng quý!</p>
+  <a href="https://zalo.me/0931881715" class="btn">
+   LIÊN HỆ ĐỂ DONATE
+  </a>
+ </div>
+</section>
+
+<section id="datdon">
+ <h2>📝 ĐẶT ĐƠN CÀY THUÊ</h2>
+ <form id="orderForm">
+  <input id="name" placeholder="Tên khách hàng" required>
+
+  <select id="version" required>
+   <option value="">Chọn phiên bản</option>
+   <option>Blox Fruits VNG</option>
+   <option>Blox Fruits Quốc tế</option>
+  </select>
+
+  <select id="service" required>
+   <option value="">Chọn dịch vụ</option>
+   <option>Cày thuê - 50.000đ</option>
+  </select>
+
+  <textarea id="note" placeholder="Nội dung yêu cầu"></textarea>
+
+  <button class="btn" type="submit">
+   GỬI ĐƠN QUA ZALO
+  </button>
+ </form>
+ <p id="result" style="text-align:center"></p>
+</section>
+
+<section id="lienhe">
+ <h2>📞 LIÊN HỆ ADMIN</h2>
+ <div class="card">
+  <h3>ZALO HỖ TRỢ</h3>
+  <p>0931881715</p>
+  <a class="btn" href="https://zalo.me/0931881715">
+   CHAT ZALO NGAY
+  </a>
+ </div>
+</section>
+
+<footer>
+ © 2026 BLOX FRUITS GAMING
+ <p>Website dịch vụ Blox Fruits VNG & Quốc tế</p>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("name").value;
+ const version=document.getElementById("version").value;
+ const service=document.getElementById("service").value;
+ const note=document.getElementById("note").value;
+
+ const message=
+ "Xin chào Admin! Tôi muốn đặt dịch vụ.%0A"+
+ "Tên: "+encodeURIComponent(name)+"%0A"+
+ "Phiên bản: "+encodeURIComponent(version)+"%0A"+
+ "Dịch vụ: "+encodeURIComponent(service)+"%0A"+
+ "Yêu cầu: "+encodeURIComponent(note);
+
+ window.open("https://zalo.me/0931881715?text="+message,"_blank");
+});
+</script>
+
+</body>
+</html>
